@@ -22,6 +22,7 @@ A Spring Boot backend service for an online school management system designed to
 
 ## Getting Started
 
+
 ### Prerequisites
 
 - Java 25 or higher
@@ -72,3 +73,19 @@ src/
     └── java/com/bootcamp/onlineschool/
         └── OnlineSchoolApplicationTests.java
 ```
+
+
+
+# Git Foundations Lab
+
+## .gitignore Updates
+
+Updated the `.gitignore` file to exclude unnecessary files from Git tracking.
+
+The following categories were added:
+
+- **Operating System Files:** Ignore system-specific files such as `.DS_Store`, `Thumbs.db`, and `desktop.ini`.
+- **Editor Files:** Ignore editor and IDE configuration folders such as `.vscode/` and `.idea/`.
+- **Temporary Files:** Ignore temporary files such as `*.tmp`, `*.temp`, and `*.swp`.
+- **Log Files:** Ignore log files (`*.log`) and log directories (`logs/`).
+- **Environment Variables:** Ignore environment configuration files such as `.env` and `.env.local`.
